@@ -1,0 +1,109 @@
+{
+  "name": "hermes-onglets",
+  "displayName": "Hermes Tabs (unofficial)",
+  "description": "%description%",
+  "version": "1.1.0",
+  "publisher": "trimegix",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "AI",
+    "Chat"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onWebviewPanel:hermesOnglets.session",
+    "onWebviewPanel:hermesOnglets.terminal"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "hermesOnglets.nouvelle",
+        "title": "%nouvelle%",
+        "icon": {
+          "light": "resources/hermes.svg",
+          "dark": "resources/hermes.svg"
+        }
+      },
+      {
+        "command": "hermesOnglets.reprendre",
+        "title": "%reprendre%",
+        "icon": "$(history)"
+      },
+      {
+        "command": "hermesOnglets.terminal",
+        "title": "%terminal%",
+        "icon": "$(terminal)"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "hermesOnglets.nouvelle",
+          "alt": "hermesOnglets.reprendre",
+          "group": "navigation@1"
+        },
+        {
+          "command": "hermesOnglets.reprendre",
+          "group": "1_hermes"
+        },
+        {
+          "command": "hermesOnglets.terminal",
+          "group": "1_hermes"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "hermesOnglets.nouvelle",
+        "key": "shift+alt+h"
+      }
+    ],
+    "configuration": {
+      "title": "Hermes",
+      "properties": {
+        "hermesOnglets.commande": {
+          "type": "string",
+          "default": "",
+          "scope": "machine",
+          "description": "%commande%"
+        },
+        "hermesOnglets.langue": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "fr",
+            "en"
+          ],
+          "default": "auto",
+          "description": "%langue%"
+        }
+      }
+    }
+  },
+  "keywords": [
+    "hermes",
+    "hermes agent",
+    "acp",
+    "chat",
+    "agent"
+  ],
+  "icon": "resources/icone.png",
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false,
+      "description": "%confiance%"
+    },
+    "virtualWorkspaces": false
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trimegix/hermes-for-vscode.git"
+  }
+}

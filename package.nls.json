@@ -1,0 +1,9 @@
+{
+  "description": "Hermes Agent sessions in VS Code editor tabs, as a chat: images, tool calls, approvals, history. Unofficial.",
+  "nouvelle": "Hermes: new session",
+  "reprendre": "Hermes: resume a session…",
+  "terminal": "Hermes: new session in terminal mode",
+  "commande": "Path to hermes. Empty: ~/.local/bin/hermes.",
+  "langue": "Interface language. Reopen Hermes tabs after a change.",
+  "confiance": "Hermes can read, edit and run things in the open folder."
+}

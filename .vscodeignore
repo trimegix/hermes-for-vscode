@@ -1,0 +1,5 @@
+test.js
+__pycache__/**
+*.vsix
+.git/**
+.gitignore

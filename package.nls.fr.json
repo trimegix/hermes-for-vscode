@@ -1,0 +1,9 @@
+{
+  "description": "Les sessions Hermes Agent dans des onglets VS Code, en conversation : images, outils, autorisations, historique. Non officiel.",
+  "nouvelle": "Hermes : nouvelle session",
+  "reprendre": "Hermes : reprendre une session…",
+  "terminal": "Hermes : nouvelle session en mode terminal",
+  "commande": "Chemin de hermes. Vide : ~/.local/bin/hermes.",
+  "langue": "Langue de l'interface. Rouvrir les onglets Hermes après un changement.",
+  "confiance": "Hermes peut lire, modifier et exécuter dans le dossier ouvert."
+}
